@@ -1,0 +1,21 @@
+campaign_id,campaign_name,channel,start_date,impressions,clicks,conversions,spend
+C001,Summer Sale,Instagram,2026-11-01,10000,800,100,4000
+C002,Winter Offers,Google,2026-11-02,15000,1200,180,6000
+C003,Brand Awareness,Facebook,2026-11-03,8000,400,40,2000
+C004,New Launch,YouTube,2026-11-04,20000,1500,150,7500
+C005,Flash Sale,Instagram,2026-11-05,12000,1000,150,5000
+C006,Product Search,Google,2026-11-06,18000,1600,240,8000
+C007,Customer Reach,Facebook,2026-11-07,9000,600,90,3000
+C008,Video Promotion,YouTube,2026-11-08,25000,2000,200,9000
+C009,Festival Sale,Instagram,2026-11-09,14000,1100,165,5500
+C010,Search Boost,Google,2026-11-10,22000,1800,270,9000
+C011,Social Growth,Facebook,2026-11-11,11000,700,70,3500
+C012,Video Campaign,YouTube,2026-11-12,30000,2400,360,12000
+C013,Holiday Deals,Instagram,2026-11-13,16000,1300,195,6500
+C014,Google Display,Google,2026-11-14,20000,1000,100,7000
+C015,Page Promotion,Facebook,2026-11-15,7000,350,35,1750
+C016,Product Review,YouTube,2026-11-16,18000,900,90,4500
+C017,Special Discount,Instagram,2026-11-17,13000,0,0,1000
+C018,Shopping Ads,Google,2026-11-18,0,0,0,500
+C019,Community Ads,Facebook,2026-11-19,10000,500,0,1500
+C020,Brand Video,YouTube,2026-11-20,28000,2100,300,10500
